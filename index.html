@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rock Paper Scissors</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <!-- HEADER -->
+        <header class="game-header">
+            <p>ULTIMATE ARCADE</p>
+
+            <h1>
+                ROCK
+                <span>PAPER</span>
+                SCISSORS
+            </h1>
+
+            <div class="subtitle">
+                CHOOSE YOUR WEAPON
+            </div>
+        </header>
+
+
+        <!-- SCORE -->
+        <section class="score-board">
+
+            <div class="score-card player-score">
+                <span>YOU</span>
+                <strong id="playerScore">0</strong>
+            </div>
+
+            <div class="vs">
+                VS
+            </div>
+
+            <div class="score-card computer-score">
+                <span>COMPUTER</span>
+                <strong id="computerScore">0</strong>
+            </div>
+
+        </section>
+
+
+        <!-- GAME ARENA -->
+        <section class="arena">
+
+            <div class="player-area">
+
+                <div class="player-label">
+                    YOU
+                </div>
+
+                <div
+                    class="hand player-hand"
+                    id="playerHand"
+                >
+                    ✊
+                </div>
+
+            </div>
+
+
+            <div class="battle-text" id="battleText">
+                READY?
+            </div>
+
+
+            <div class="computer-area">
+
+                <div class="computer-label">
+                    COMPUTER
+                </div>
+
+                <div
+                    class="hand computer-hand"
+                    id="computerHand"
+                >
+                    ✊
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESULT -->
+        <div class="result" id="result">
+            Make your move!
+        </div>
+
+
+        <!-- CHOICES -->
+        <section class="choices">
+
+            <button
+                class="choice"
+                data-choice="rock"
+            >
+                <span class="choice-icon">✊</span>
+                <span>ROCK</span>
+            </button>
+
+
+            <button
+                class="choice"
+                data-choice="paper"
+            >
+                <span class="choice-icon">✋</span>
+                <span>PAPER</span>
+            </button>
+
+
+            <button
+                class="choice"
+                data-choice="scissors"
+            >
+                <span class="choice-icon">✌️</span>
+                <span>SCISSORS</span>
+            </button>
+
+        </section>
+
+
+        <!-- COUNTDOWN -->
+        <div
+            class="countdown"
+            id="countdown"
+        ></div>
+
+
+        <!-- RESET -->
+        <button
+            class="reset-btn"
+            id="resetBtn"
+        >
+            ↻ RESET GAME
+        </button>
+
+
+        <!-- FOOTER -->
+        <footer>
+            <p>
+                ROCK • PAPER • SCISSORS
+            </p>
+        </footer>
+
+    </div>
+
+
+    <!-- WINNER POPUP -->
+    <div
+        class="winner-popup"
+        id="winnerPopup"
+    >
+
+        <div class="popup-content">
+
+            <div
+                class="trophy"
+                id="popupIcon"
+            >
+                🏆
+            </div>
+
+            <h2 id="popupTitle">
+                YOU WIN!
+            </h2>
+
+            <p id="popupMessage">
+                Great game!
+            </p>
+
+            <button
+                id="playAgainBtn"
+            >
+                PLAY AGAIN
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
